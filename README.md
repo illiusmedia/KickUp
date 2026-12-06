@@ -12,8 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9NWJR9M6G6DW"><img src="https://img.shields.io/badge/Microsoft%20Store-Get%20it%20free-FFA0A8?style=for-the-badge&logo=windows&logoColor=0B2235&labelColor=0F3049" alt="Get it on the Microsoft Store"></a>
-  <a href="https://kickup.dev"><img src="https://img.shields.io/badge/Website-kickup.dev-5CC2F2?style=for-the-badge&labelColor=0F3049" alt="kickup.dev"></a>
+  <a href="https://apps.microsoft.com/detail/9NWJR9M6G6DW"><img src="https://kickup.dev/wp-content/uploads/2026/12/kickup-github-btn-store.png" alt="Get it free on Microsoft Store" height="44"></a>
+  &nbsp;
+  <a href="https://kickup.dev"><img src="https://kickup.dev/wp-content/uploads/2026/12/kickup-github-btn-web.png" alt="Visit kickup.dev" height="44"></a>
 </p>
 
 <p align="center">
@@ -33,7 +34,7 @@ Most of us type the same commands in the same folders every day. KickUp turns th
 - **QuickStart bar.** Pin your favorites and run them with the F1-F12 keys.
 - **History bar.** Every KickUp you run gets an icon. Click it to jump back to that tab and line.
 - **Tabs that follow you.** Tabs name themselves after the folder you're in, in any shell.
-- **A real terminal underneath.** Built on ConPTY and xterm.js, with GPU rendering, clickable links, images and emojis, drag and drop, image paste and search across tabs.
+- **A real terminal underneath.** Named Termila. Built on ConPTY and xterm.js, with GPU rendering, clickable links, images and emojis, drag and drop, image paste and search across tabs.
 
 ## Install
 
